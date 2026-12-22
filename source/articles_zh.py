@@ -1,7 +1,37 @@
 # Simplified Chinese journal articles for the Chinese site. Keyed by the English slug in articles.py.
 # Body HTML mirrors the English structure tag for tag; only the text is translated.
 
+from planner import calendar as _planner
+
 ARTICLES_ZH = {
+  'holiday-planner-2027': dict(
+    seo='2027马来西亚长周末与公共假期：请假攻略及旅游推荐',
+    title='2027请假攻略：请十天，放三个长假',
+    lead='2027年的假期排得正好。请对十天假，就能换来三个九天长假。什么时候请，去哪里玩，先帮您排好。',
+    excerpt='2027年哪天请假最划算，又该去哪里玩。',
+    read='4分钟阅读',
+    alt='日出时分，卡帕多奇亚山谷上空的热气球',
+    body='''<h2>全年假期一览</h2>
+    ''' + _planner(True) + '''
+    <p class="lv-note">以雪兰莪与吉隆坡、周六周日休息为准，个别日期或有调整。</p>
+    <h2>先排这三个</h2>
+    <h3>二月：看雪、看热气球，或去海边</h3>
+    <p>请2月9日至12日四天，农历新年便有九天长假。<a href="tour-ap-finland.html">芬兰拉普兰</a>2月6日出发，<a href="tour-gd-turkiye.html">土耳其</a>2月7日出发，都在15日星期一回到家，要多请一天。假不够用？2月6日的<a href="tour-gd-bali.html">巴厘岛</a>团，请两天就行。</p>
+    <h3>三月：请三天，休九天</h3>
+    <p>请3月8、9、12日。<a href="tour-gd-turkiye.html">土耳其</a>团3月6日去、14日回，刚好用满开斋节长假。3月10日的<a href="tour-gd-bali.html">巴厘岛</a>团，只需请一天。</p>
+    <h3>五月：一周两个假期</h3>
+    <p>星期一是哈芝节，星期四是卫塞节，中间补请三天，前后便连成九天。<a href="tour-ap-australia.html">悉尼与墨尔本</a>，或<a href="tour-ap-zhangjiajie.html">张家界</a>，同是5月15日至23日。</p>
+    <p class="pull">五月请三天，出门玩九天。</p>
+    <h2>短假也别浪费</h2>
+    <p>大宝森节、国庆日和马来西亚日，适合在国内走走，去处可看<a href="journal-long-weekend-malaysia.html">马来西亚长周末推荐</a>。六月请两天，6月3日至7日可去<a href="tour-gd-vietnam.html">岘港</a>或<a href="tour-gd-taiwan.html">台北</a>。十月请三天，换六天<a href="tour-gd-korea.html">韩国</a>，正好赏秋。</p>
+    <h2>留两个日子给丝路</h2>
+    <p>我们的<a href="tour-qinghai-gansu.html">大美青甘</a>团，6月4日与10月22日出发。十天走过沙漠、石窟与盐湖，两个团期都连着公共假期，约请五天假。</p>
+    <h2>年尾，去看雪</h2>
+    <p>圣诞节与元旦都落在星期六，请12月27日至31日五天，便有九天连假。<a href="tour-ap-dongbei.html">哈尔滨与长白山</a>团12月26日出发、1月2日回来，正好排进去。</p>
+    <div class="callout">各州假期不尽相同，个别日期或有调整，请假前先核对所在州属的安排。热门日子满得快，定了就早点订。</div>''',
+    cta=('规划2027年的旅程', '告诉我们想用哪个假期、几位出游，我们为您推荐合适的团期。', '浏览旅游团'),
+  ),
+
   'long-weekend-malaysia': dict(
     seo='2027长周末去哪玩？马来西亚国内旅游好去处',
     title='2027长周末，去哪走走？',
@@ -11,8 +41,8 @@ ARTICLES_ZH = {
     alt='金马伦高原山坡上层层叠叠的茶园', credit='图片：Will Ellis，<a href="https://commons.wikimedia.org/w/index.php?curid=1872781" rel="noopener" target="_blank">Wikimedia Commons</a>，CC BY 2.0',
     body='''<p>好的旅行，不一定要走得远。一个长周末，就够从城市换到清凉的高原、古城里的一盘小贩美食，或一片安静的海滩，回到公司也不用倒时差。</p>
     <h2>先记下日期</h2>
-    <table class="data-table"><thead><tr><th scope="col">假期</th><th scope="col">2027年</th><th scope="col">连假</th></tr></thead><tbody><tr><td>大宝森节</td><td>1月22日（五）</td><td>3天，限有放假的州属</td></tr><tr><td>联邦直辖区日</td><td>2月1日（一）</td><td>3天，吉隆坡、布城与纳闽</td></tr><tr><td>卫塞节</td><td>5月20日（四）</td><td>星期五请假，连休4天</td></tr><tr><td>国家元首诞辰</td><td>6月7日（一）</td><td>3天</td></tr><tr><td>马来西亚日</td><td>9月16日（四）</td><td>星期五请假，连休4天</td></tr></tbody></table>
-    <p>各州假期不尽相同，出发前请先确认所在州属的安排。</p>
+    <table class="data-table"><thead><tr><th scope="col">假期</th><th scope="col">2027年</th><th scope="col">连假</th></tr></thead><tbody><tr><td>大宝森节</td><td>1月22日（五）</td><td>3天，限有放假的州属</td></tr><tr><td>联邦直辖区日</td><td>2月1日（一）</td><td>3天，吉隆坡、布城与纳闽</td></tr><tr><td>哈芝节</td><td>5月17日（一）</td><td>3天</td></tr><tr><td>卫塞节</td><td>5月20日（四）</td><td>星期五请假，连休4天</td></tr><tr><td>国家元首诞辰</td><td>6月7日（一）</td><td>3天</td></tr><tr><td>马来西亚日</td><td>9月16日（四）</td><td>星期五请假，连休4天</td></tr></tbody></table>
+    <p>各州假期不尽相同，出发前请先确认所在州属的安排。想知道全年哪天请假最划算，可看<a href="journal-holiday-planner-2027.html">2027请假攻略</a>。</p>
     <h2>开车几小时就到</h2>
     <h3>金马伦高原</h3>
     <p>茶园层层铺满山坡，还有草莓园、苔藓森林步道，空气凉得要加件外套。从巴生出发约三个半小时。高原午后常下雨，户外行程最好安排在早上。</p>

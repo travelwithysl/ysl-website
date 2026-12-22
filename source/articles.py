@@ -2,9 +2,35 @@
 # Each article: slug, cat (dest / tips / corp), title, lead (also the card excerpt), date, read time,
 # image (img) or a placeholder (slot: c1, c2, label), body (HTML), and a closing call to action.
 
+from planner import calendar as _planner
+
 WA = 'Chat on WhatsApp'
 
 ARTICLES = [
+  dict(slug='holiday-planner-2027', cat='tips', seo='Malaysia Long Weekends 2027: Holiday Planner and Where to Go', title='2027 holiday planner: ten days of leave, three long breaks',
+    lead='The 2027 calendar is kind to travellers. Take leave on the right ten days and you get three breaks of nine days each. Here is when to take it, and where to go.',
+    excerpt='When to take leave in 2027, and the trips that fit each break.',
+    date='22 December 2026', read='4 min read', img='gd-turkiye-hero.jpg', alt='Hot-air balloons over the valleys of Cappadocia at sunrise',
+    body='''<h2>The year at a glance</h2>
+    ''' + _planner() + '''
+    <p class="lv-note">For Selangor and Kuala Lumpur, with Saturday and Sunday off. Some dates may still change.</p>
+    <h2>Plan these three first</h2>
+    <h3>February: snow, balloons or a beach</h3>
+    <p>Take 9 to 12 February off and Chinese New Year becomes a nine-day break. <a href="tour-ap-finland.html">Finnish Lapland</a> leaves on 6 February and <a href="tour-gd-turkiye.html">Türkiye</a> on 7 February; both come home on Monday the 15th, so add one more day of leave. Short of leave? <a href="tour-gd-bali.html">Bali</a> on 6 February needs only two days.</p>
+    <h3>March: nine days for three</h3>
+    <p>Take 8, 9 and 12 March. <a href="tour-gd-turkiye.html">Türkiye</a> runs from 6 to 14 March and fits the Raya break exactly. <a href="tour-gd-bali.html">Bali</a> on 10 March takes just one day of leave.</p>
+    <h3>May: two holidays in one week</h3>
+    <p>Hari Raya Haji on Monday and Wesak Day on Thursday leave three days to fill. <a href="tour-ap-australia.html">Sydney and Melbourne</a> and <a href="tour-ap-zhangjiajie.html">Zhangjiajie</a> both run from 15 to 23 May.</p>
+    <p class="pull">Three days of leave in May, nine days away.</p>
+    <h2>Make the most of the short ones</h2>
+    <p>Thaipusam, Merdeka and Malaysia Day are made for a trip close to home: see our guide to <a href="journal-long-weekend-malaysia.html">long weekends in Malaysia</a>. With two days of leave in June, <a href="tour-gd-vietnam.html">Da Nang</a> or <a href="tour-gd-taiwan.html">Taipei</a> fits from 3 to 7 June. In October, three days of leave buys six in <a href="tour-gd-korea.html">Korea</a>, in time for the autumn colour.</p>
+    <h2>Two dates for the Silk Road</h2>
+    <p>Our own <a href="tour-qinghai-gansu.html">Majestic Qinghai &amp; Gansu</a> tour leaves on 4 June and 22 October. Ten days across deserts, painted caves and salt lakes, each beside a public holiday, for about five days of leave.</p>
+    <h2>End the year in the snow</h2>
+    <p>Christmas and New Year’s Day both fall on a Saturday. Take 27 to 31 December and you have nine days. <a href="tour-ap-dongbei.html">Harbin and Changbai Mountain</a>, from 26 December to 2 January, fits inside.</p>
+    <div class="callout">Holidays differ from state to state, and some dates may still move. Check your own state’s calendar before you apply for leave, then book early: these weeks fill first.</div>''',
+    cta=('Plan your 2027 trips', 'Tell us which break you have in mind and who is travelling, and we’ll suggest the departures that fit.', 'tours.html', 'Browse tours')),
+
   dict(slug='chinese-new-year-2027', cat='dest', seo='Chinese New Year 2027 Holiday Packages from Malaysia: 8 Group Tours for the Long Break', title='Chinese New Year 2027: eight trips for the long break',
     lead='Chinese New Year falls on Saturday 6 February 2027. With the public holidays and a few days of leave, the break stretches to a week or more: long enough for snow, a southern summer or the desert. These are the eight departures we would book first.',
     excerpt='Eight group tours that leave around 6 February 2027.',
@@ -44,8 +70,8 @@ ARTICLES = [
     date='3 November 2026', updated='22 December 2026', read='5 min read', img='jr-long-weekend.jpg', alt='Tea estates rolling over the hills of the Cameron Highlands', credit='Photo: Will Ellis, <a href="https://commons.wikimedia.org/w/index.php?curid=1872781" rel="noopener" target="_blank">Wikimedia Commons</a>, CC BY 2.0',
     body='''<p>Some of the best trips are the short ones. A long weekend is enough to swap the city for cool hill air, a plate of hawker food in a heritage town, or a quiet beach, and be back at your desk the next morning without jet lag.</p>
     <h2>Dates to mark</h2>
-    <table class="data-table"><thead><tr><th scope="col">Holiday</th><th scope="col">2027</th><th scope="col">The break</th></tr></thead><tbody><tr><td>Thaipusam</td><td>Fri 22 Jan</td><td>3 days, in states that observe it</td></tr><tr><td>Federal Territory Day</td><td>Mon 1 Feb</td><td>3 days, in Kuala Lumpur, Putrajaya and Labuan</td></tr><tr><td>Wesak Day</td><td>Thu 20 May</td><td>4 days, with Friday off</td></tr><tr><td>Agong’s Birthday</td><td>Mon 7 Jun</td><td>3 days</td></tr><tr><td>Malaysia Day</td><td>Thu 16 Sep</td><td>4 days, with Friday off</td></tr></tbody></table>
-    <p>Holidays differ from state to state, so check your own state’s calendar before you plan.</p>
+    <table class="data-table"><thead><tr><th scope="col">Holiday</th><th scope="col">2027</th><th scope="col">The break</th></tr></thead><tbody><tr><td>Thaipusam</td><td>Fri 22 Jan</td><td>3 days, in states that observe it</td></tr><tr><td>Federal Territory Day</td><td>Mon 1 Feb</td><td>3 days, in Kuala Lumpur, Putrajaya and Labuan</td></tr><tr><td>Hari Raya Haji</td><td>Mon 17 May</td><td>3 days</td></tr><tr><td>Wesak Day</td><td>Thu 20 May</td><td>4 days, with Friday off</td></tr><tr><td>Agong’s Birthday</td><td>Mon 7 Jun</td><td>3 days</td></tr><tr><td>Malaysia Day</td><td>Thu 16 Sep</td><td>4 days, with Friday off</td></tr></tbody></table>
+    <p>Holidays differ from state to state, so check your own state’s calendar before you plan. For the whole year, with the best days to take leave, see our <a href="journal-holiday-planner-2027.html">2027 holiday planner</a>.</p>
     <h2>A few hours by road</h2>
     <h3>Cameron Highlands</h3>
     <p>Tea estates rolling over the hills, strawberry farms, mossy forest trails and air cool enough for a jumper. About three and a half hours from Klang. Rain is common in the afternoon, so plan the outdoor walks for the morning.</p>
