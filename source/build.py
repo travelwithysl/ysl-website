@@ -61,7 +61,7 @@ def footer():
       <div><h4>Get in touch</h4><ul><li>{CONTACT['phone']}</li><li><a href="https://wa.me/{CONTACT['wa']}" target="_blank" rel="noopener">WhatsApp {CONTACT['whatsapp']}</a></li><li>{CONTACT['email']}</li><li><a href="{CONTACT['facebook']}" target="_blank" rel="noopener">Facebook</a></li><li><a href="{CONTACT['instagram']}" target="_blank" rel="noopener">Instagram @ysltravel</a></li><li><a href="{CONTACT['maps']}" target="_blank" rel="noopener">Google Maps</a></li></ul></div>
     </div>
     <div class="foot-base">
-      <span>&copy; 2026 YSL Travel &amp; Tours Sdn Bhd (200901034692 (877803-T)) &nbsp; <span lang="zh-Hans">咏胜天下旅游有限公司</span></span>
+      <span>&copy; YSL Travel &amp; Tours Sdn Bhd (200901034692 (877803-T)) &nbsp; <span lang="zh-Hans">咏胜天下旅游有限公司</span></span>
       <span><a href="privacy.html">Privacy Notice</a> &nbsp; Licence KPL 6107 &nbsp; Member of MATTA, MITA, MICA and MCTA</span>
     </div>
   </div>
@@ -98,7 +98,7 @@ def post_card(p):
     else:
         c1, c2, lab = p['slot']
         vis = f'<div class="media slot" style="--c1:{c1};--c2:{c2}"><b>{lab}</b><small>Photo to come</small></div>'
-    return f'''<a class="post-card rv" href="{p['href']}" data-cat="{p['cat']}">{vis}<span class="tag">{p['cat_label']}</span><h3>{p['title']}</h3><p>{p['excerpt']}</p><span class="date">{p['date']}</span></a>'''
+    return f'''<a class="post-card rv" href="{p['href']}" data-cat="{p['cat']}">{vis}<span class="tag">{p['cat_label']}</span><h3>{p['title']}</h3><p>{p['excerpt']}</p><span class="date">{p.get('updated') or p['date']}</span></a>'''
 
 def page(fname, title, desc, body, current, home=False, extra_head='', extra_js='', og_image='assets/hero.jpg'):
     if LANG == 'zh':
@@ -751,7 +751,7 @@ def build_gd_tour(q):
 # ======================= JOURNAL =======================
 def _by_date(a):
     import datetime
-    return datetime.datetime.strptime(a.get('date_en', a['date']), '%d %B %Y')
+    return datetime.datetime.strptime(a.get('updated_en') or a.get('updated') or a.get('date_en', a['date']), '%d %B %Y')
 
 def build_journal():
     posts = sorted(ARTICLES, key=_by_date, reverse=True)
@@ -787,7 +787,7 @@ def build_article(a):
     <span class="tag">{a['cat_label']}</span>
     <h1 class="h-xl">{a['title']}</h1>
     <p class="lead">{a['lead']}</p>
-    <div class="byline"><span>By the YSL team</span><span>{a['date']}</span><span>{a['read']}</span></div>
+    <div class="byline"><span>By the YSL team</span><span>{('更新于' if LANG == 'zh' else 'Updated ') + a['updated'] if a.get('updated') else a['date']}</span><span>{a['read']}</span></div>
   </header>
   {fig}
   <div class="article-body">

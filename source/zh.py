@@ -162,6 +162,8 @@ def localise(SERVICES, TOURS, CONTACT, MEMBERS, OPENINGS, QG, GD_TOURS, ARTICLES
             b['slot'] = (a['slot'][0], a['slot'][1], z['slot_label'])
         b['cat_label'] = CAT_LABEL_ZH[a['cat']]
         b['date_en'], b['date'] = a['date'], zh_date(a['date'])
+        if a.get('updated'):
+            b['updated_en'], b['updated'] = a['updated'], zh_date(a['updated'])
         articles.append(b)
     return services, tours, contact, members, openings, qg, gd, articles
 
