@@ -120,3 +120,6 @@ html .t-dep > span:first-child { flex: none; white-space: nowrap; }
   .lv-d { gap: 4px; }
   .lv-d span { font-size: 16px; border-radius: 7px; padding: 7px 0 8px; }
 }
+
+.article-body .inline-fig { margin: 28px auto; max-width: 536px; }
+.article-body .inline-fig img { width: 100%; height: auto; border-radius: 18px; }
