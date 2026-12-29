@@ -75,6 +75,22 @@ TOURS = [
          line='Uluwatu, Ubud, Kintamani, dolphins at Lovina and sunset at Tanah Lot', img='gd-bali-card.jpg'),
     dict(slug='gd-usa', dur='10D7N', page='tour-gd-usa.html', brand='Golden Destinations', iata='JFK', short='USA', title='East Coast USA', region='United States', cat='americas', kind='Group tour',
          line='New York, Philadelphia, Washington DC, Niagara Falls and Boston', img='gd-usa-card.jpg'),
+    dict(slug='gd-shanghai', dur='8D6N', page='tour-gd-shanghai.html', brand='Golden Destinations', iata='PVG', short='Shanghai', title='Shanghai, Suzhou, Hangzhou &amp; Wuzhen', region='China', cat='asia', kind='Group tour',
+         line='West Lake, a night in Wuzhen water town, the lanes of Suzhou and old Shanghai', img='gd-shanghai-card.jpg'),
+    dict(slug='gd-jiuzhaigou', dur='9D7N', page='tour-gd-jiuzhaigou.html', brand='Golden Destinations', iata='CTU', short='Jiuzhaigou', title='Chengdu, Jiuzhaigou &amp; Huanglong', region='China', cat='asia', kind='Group tour',
+         line='Jade lakes, the Leshan Giant Buddha and the giant pandas, with no shopping stops', img='gd-jiuzhaigou-card.jpg'),
+    dict(slug='gd-hanoi', dur='6D5N', page='tour-gd-hanoi.html', brand='Golden Destinations', iata='HAN', short='Hanoi', title='Hanoi, Sapa &amp; Halong Bay', region='Vietnam', cat='asia', kind='Group tour',
+         line='A day on Halong Bay, the hills of Sapa and the cable car up Mount Fansipan', img='gd-hanoi-card.jpg'),
+    dict(slug='gd-osaka', dur='6D4N', page='tour-gd-osaka.html', brand='Golden Destinations', iata='KIX', short='Osaka', title='Osaka, Kyoto &amp; Nara', region='Japan', cat='asia', kind='Group tour',
+         line='The deer of Nara, Kyoto’s torii gates and bamboo, and a free day in Osaka', img='gd-osaka-card.jpg'),
+    dict(slug='gd-sri-lanka', dur='8D7N', page='tour-gd-sri-lanka.html', brand='Golden Destinations', iata='CMB', short='Sri Lanka', title='Sri Lanka Discovery', region='Sri Lanka', cat='asia', kind='Group tour',
+         line='Tea hills, the Nine Arch Bridge, a safari in Yala and the ramparts of Galle', img='gd-sri-lanka-card.jpg'),
+    dict(slug='gd-italy', dur='10D7N', page='tour-gd-italy.html', brand='Golden Destinations', iata='MXP', short='Italy', title='Italy &amp; the Cinque Terre', region='Europe', cat='europe', kind='Group tour',
+         line='Milan, the Cinque Terre by train, Pisa, Rome, Florence and Venice', img='gd-italy-card.jpg'),
+    dict(slug='gd-caucasus', dur='11D9N', page='tour-gd-caucasus.html', brand='Golden Destinations', iata='GYD', short='Caucasus', title='Azerbaijan, Georgia &amp; Armenia', region='Caucasus', cat='europe', kind='Group tour',
+         line='Baku’s eternal flames, Georgia’s mountain churches and Armenia’s Lake Sevan', img='gd-caucasus-card.jpg'),
+    dict(slug='gd-kenya', dur='7D4N', page='tour-gd-kenya.html', brand='Golden Destinations', iata='NBO', short='Kenya', title='Kenya Safari', region='Africa', cat='africa', kind='Group tour',
+         line='Lake Naivasha, Lake Nakuru and two nights in the Maasai Mara by 4x4', img='gd-kenya-card.jpg'),
     # partner tours from Apple Vacations (applevacations.my), named only on their tour pages
     dict(slug='ap-zhangjiajie', dur='9D6N', page='tour-ap-zhangjiajie.html', brand='Apple Vacations', iata='CSX', short='Zhangjiajie', title='Zhangjiajie, Tianmen Mountain &amp; Phoenix Town', region='China', cat='asia', kind='Group tour',
          line='The sandstone pillars, the glass bridge, Tianmen Mountain and Phoenix Ancient Town', img='ap-zhangjiajie-card.jpg'),
@@ -501,6 +517,167 @@ GD_TOURS = [
     excluded=['US visa and visa fee', 'Travel insurance and tipping, unless stated', 'Meals not listed'],
     notes='Malaysians need a US visa. Apply within two weeks of booking; the visa fee is not refundable. Hotels in the US have two queen beds and no triple rooms.',
   ),
+  dict(slug='gd-shanghai', page='tour-gd-shanghai.html', title='Shanghai, Suzhou, Hangzhou &amp; Wuzhen', region='China', duration='8 days, 6 nights', hero='gd-shanghai-hero.jpg', hero_alt='The curved roofs of Yuyuan in old Shanghai, lit up at dusk',
+    seo='Shanghai Tour Package from Malaysia: Suzhou, Hangzhou and Wuzhen Water Town',
+    line='West Lake, a night in Wuzhen, the lanes of Suzhou, and Shanghai old and new.', hotels='4-star, with a local 5-star in Wuzhen',
+    head='Jiangnan, one water town at a time.',
+    lead='Hangzhou’s West Lake and the Grand Canal, an evening among the lamplit canals of Wuzhen, the gardens and old lanes of Suzhou, then Shanghai, with a full day to spend as you please.',
+    highlights=['West Lake, Hangzhou', 'The Grand Canal', 'Wuzhen West Gate by night', 'Tang Bohu garden, Suzhou', 'Pingjiang Road', 'Yuyuan and the City God Temple', 'Nanjing Road', 'A free day in Shanghai'],
+    days=[
+      _d('Kuala Lumpur to Shanghai', '', ['Fly to Shanghai, with a meal on board.'], 'Shanghai'),
+      _d('West Lake, Hangzhou', 'B, L, D', ['About two hours to Hangzhou and <b>West Lake</b>, a UNESCO landscape of willows, causeways and hills.', '<b>Liulang Wenying</b>, once an imperial garden on the lakeshore.', 'An evening on <b>Southern Song Imperial Street</b>.'], 'Hangzhou'),
+      _d('The Grand Canal and Wuzhen', 'B, L, D', ['The old warehouses of Dadou Road, beside the <b>Beijing–Hangzhou Grand Canal</b>.', '<b>Wuzhen West Gate</b>, stone bridges and timber houses along the water, at its best after dark.'], 'Wuzhen'),
+      _d('Suzhou', 'B, L, D', ['The <b>Tang Bohu garden</b>, named after Suzhou’s most famous painter.', '<b>Pingjiang Road</b>, a canal-side lane eight centuries old, and the shops of Yanhengcang Street.', '<b>Jinji Lake</b> and the modern skyline.'], 'Suzhou'),
+      _d('Suzhou to Shanghai', 'B, L', ['<b>Guangfulin Heritage Park</b>, where Shanghai’s story begins, with its rooftops rising out of the water.', 'Duoyun, a bookshop worth the detour.', '<b>Nanjing Road</b> in the evening.'], 'Shanghai'),
+      _d('A free day in Shanghai', 'B', ['The day is yours: the Bund, a museum, Shanghai Disneyland at your own expense, or a long lunch.'], 'Shanghai'),
+      _d('Old Shanghai, fly home', 'B, L', ['The shikumen lanes of <b>Xintiandi and Zhangyuan</b>.', '<b>Yuyuan</b> and the streets around the City God Temple.', 'Florentia Village outlets, then the airport.']),
+      _d('Arrive in Kuala Lumpur', '', ['Welcome home.']),
+    ],
+    included=['Return flights from Kuala Lumpur', 'Six nights: Shanghai 3, Hangzhou 1, Wuzhen 1, Suzhou 1', '6 breakfasts, 5 lunches and 3 dinners, with the local cooking of each town', 'Entrances to the listed sights'],
+    excluded=['Meals and activities on the free day', 'Travel insurance and tipping, unless stated'],
+    notes='The Wuzhen hotel has no triple rooms. Malaysians can currently visit China visa-free for short stays; we confirm the rule when you book.',
+  ),
+  dict(slug='gd-jiuzhaigou', page='tour-gd-jiuzhaigou.html', title='Chengdu, Jiuzhaigou &amp; Huanglong', region='China', duration='9 days, 7 nights', hero='gd-jiuzhaigou-hero.jpg', hero_alt='Turquoise terraced pools below the forest in Huanglong, Sichuan',
+    seo='Jiuzhaigou Tour Package from Malaysia: Chengdu, Huanglong and Giant Pandas',
+    line='The jade lakes of Jiuzhaigou, the pools of Huanglong, and Chengdu’s giant pandas.', hotels='4 and 5-star',
+    head='Sichuan, from the pandas to the jade lakes.',
+    lead='The Leshan Giant Buddha from the river, the old towns around Dujiangyan, the terraced pools of Huanglong and a full day among the lakes of Jiuzhaigou, then the high-speed train back to Chengdu for pandas, teahouses and hotpot.',
+    highlights=['Jiuzhaigou by eco-bus', 'The pools of Huanglong', 'Leshan Giant Buddha by boat', 'Giant Panda Base', 'Bamboo weaving workshop', 'Songpan Ancient City', 'High-speed train to Chengdu', 'Kuanzhai Alley'],
+    days=[
+      _d('Kuala Lumpur to Chengdu', '', ['Fly to Chengdu, with a meal on board.'], 'Chengdu'),
+      _d('Huanglongxi and Leshan', 'B, L, D', ['<b>Huanglongxi</b>, an old river town of teahouses and timber streets.', 'The <b>Leshan Giant Buddha</b>, 71 metres tall and carved into the cliff, seen from a boat.', 'Leshan’s Zhanggongqiao food street.'], 'Leshan'),
+      _d('Bamboo weaving and Dujiangyan', 'B, L, D', ['The <b>Bamboo Weaving Art Museum</b> in Qingshen, with a go at weaving yourself.', 'Zhongshuge, a bookshop of mirrors and arches, and Panda Square.', 'The South Bridge and <b>Guanxian Ancient Town</b> by the river.'], 'Dujiangyan'),
+      _d('Huanglong', 'B, L, D', ['Into the mountains by way of the Diexi lakes.', '<b>Huanglong</b>, terraces of turquoise and gold pools stepping down the valley.', 'On to Jiuzhaigou.'], 'Jiuzhaigou', note='The Huanglong cable car and buggy are not included.'),
+      _d('Jiuzhaigou', 'B, L, D', ['A full day in <b>Jiuzhaigou</b>: clear lakes, waterfalls and forest, by the park’s eco-bus.'], 'Jiuzhaigou'),
+      _d('Songpan, train to Chengdu', 'B, L, D', ['The walls of <b>Songpan Ancient City</b>.', 'The <b>high-speed train</b> to Chengdu.', 'The Tianfu Twin Towers and the Jiaozi Ring footbridge lit up at night.'], 'Chengdu'),
+      _d('Chengdu', 'B, D', ['<b>Jinli</b>, a lantern-lit street of snacks and crafts.', 'Eastern Suburb Memory, an old factory turned arts quarter.'], 'Chengdu'),
+      _d('Giant pandas, fly home', 'B, L, D', ['The <b>Giant Panda Base</b>, by buggy.', '<b>Kuanzhai Alley</b> and Chunxi Road, then the airport.']),
+      _d('Arrive in Kuala Lumpur', '', ['Welcome home.']),
+    ],
+    included=['Return flights from Kuala Lumpur', 'Seven nights in 4 and 5-star hotels: Chengdu 3, Jiuzhaigou 2, Leshan 1, Dujiangyan 1', '7 breakfasts, 6 lunches and 7 dinners, including Sichuan, Tibetan and Qiang cooking and a hotpot', 'High-speed train to Chengdu, second class', 'Listed entrances, the Leshan boat, the Jiuzhaigou eco-bus and the Panda Base buggy'],
+    excluded=['The Huanglong cable car and buggy', 'Travel insurance and tipping, unless stated'],
+    notes='No shopping stops. Huanglong and Jiuzhaigou are high, so walk slowly on arrival; if you have a heart or lung condition, speak to your doctor before booking. Snow or repairs can close parts of either park. Malaysians can currently visit China visa-free for short stays; we confirm the rule when you book.',
+  ),
+  dict(slug='gd-hanoi', page='tour-gd-hanoi.html', title='Hanoi, Sapa &amp; Halong Bay', region='Vietnam', duration='6 days, 5 nights', hero='gd-hanoi-hero.jpg', hero_alt='Cable cars crossing the misty mountains to the summit of Fansipan',
+    seo='Hanoi Tour Package from Malaysia: Sapa, Mount Fansipan and Halong Bay',
+    line='A day on Halong Bay, two nights in the hills of Sapa, and the roof of Indochina.', hotels='Local 4-star',
+    head='North Vietnam, from the sea to the summit.',
+    lead='A full day among the limestone islands of Halong Bay, then up to the rice terraces of Sapa, the cable car to the summit of Fansipan at 3,143 metres, a glass bridge over the pass and an evening in Hanoi’s old quarter.',
+    highlights=['Halong Bay day cruise', 'Sung Sot Cave', 'Titop Island', 'Cat Cat Village', 'Mount Fansipan by cable car', 'Rong May Glass Bridge', 'Sapa night market', 'Hanoi’s 36 Streets'],
+    days=[
+      _d('Kuala Lumpur to Halong Bay', 'D', ['Fly to Hanoi, and drive on to the coast.', 'The <b>Halong night market</b>, and coffee with a banh mi at a koi-pond café.'], 'Halong Bay'),
+      _d('Halong Bay', 'B, L, D', ['A <b>day cruise on Halong Bay</b>, about eight hours, with a buffet lunch on board.', '<b>Sung Sot Cave</b>, Titop Island and Luon Cave, with music on the sundeck.', 'Back to Hanoi.'], 'Hanoi', note='The small boat into Luon Cave is an optional extra.'),
+      _d('Hanoi to Sapa', 'B, L, D', ['Up into the mountains to Sapa.', '<b>Cat Cat Village</b>, with its rice terraces, waterfall and craft houses.', 'The Moana viewpoint, and Sapa’s night market.'], 'Sapa'),
+      _d('Mount Fansipan', 'B, L, D', ['The Muong Hoa funicular, then the <b>cable car up Fansipan</b>, the highest mountain in Indochina, and a tram to the summit.', 'The <b>Rong May Glass Bridge</b>, high above the O Quy Ho pass.'], 'Sapa', note='If the cable car is closed for maintenance, another sight takes its place.'),
+      _d('Sapa to Hanoi', 'B, L, D', ['Down to Hanoi, for <b>West Lake</b> and Tran Quoc Pagoda.', 'The <b>36 Streets</b> of the old quarter and Hoan Kiem Lake.'], 'Hanoi'),
+      _d('Hanoi to Kuala Lumpur', 'B', ['Fly home.']),
+    ],
+    included=['Return flights from Kuala Lumpur', 'Five nights in local 4-star hotels: Hanoi 2, Sapa 2, Halong Bay 1', '5 breakfasts, 4 lunches and 5 dinners, including the cruise buffet, a Fansipan buffet and a French-style high tea', 'Halong Bay day cruise', 'Fansipan return cable car, and the summit tram one way'],
+    excluded=['The small boat into Luon Cave', 'Optional extras, such as a trishaw ride in Hanoi', 'Travel insurance and tipping, unless stated'],
+    notes='Sapa is far cooler than Hanoi, and near freezing on Fansipan in winter. Pack a warm jacket.',
+  ),
+  dict(slug='gd-osaka', page='tour-gd-osaka.html', title='Osaka, Kyoto &amp; Nara', region='Japan', duration='6 days, 4 nights', hero='gd-osaka-hero.jpg', hero_alt='Osaka Castle above the trees on a clear day',
+    seo='Osaka Tour Package from Malaysia: Kyoto, Nara and a Free Day',
+    line='The deer of Nara, the torii gates of Kyoto, and a free day in Osaka.', hotels='4-star, three nights in central Osaka',
+    head='Kansai, with a day to yourself.',
+    lead='Nara’s deer and its ancient palace grounds, the thousands of torii gates at Fushimi Inari, Arashiyama’s bamboo grove and a tea ceremony in Kyoto, then Osaka’s markets and neon, with one whole day left open.',
+    highlights=['Nara Deer Park', 'Nigatsu-do', 'Fushimi Inari’s torii gates', 'Arashiyama bamboo grove', 'Japanese tea ceremony', 'Dotonbori and Shinsaibashi', 'Kuromon Market', 'A free day in Osaka'],
+    days=[
+      _d('Kuala Lumpur to Osaka', '', ['Fly to Osaka.']),
+      _d('Nara', 'L', ['<b>Nara Deer Park</b>, home to more than 1,200 deer.', 'The terrace of <b>Nigatsu-do</b>, looking over the city.', 'The <b>Nara Palace Site</b>, heart of Japan’s eighth-century capital.', 'On to Osaka.'], 'Osaka'),
+      _d('Kyoto', 'B, L', ['<b>Fushimi Inari</b> and its tunnels of vermilion gates.', 'The <b>bamboo grove at Arashiyama</b>.', 'A <b>Japanese tea ceremony</b>.', 'An evening in Shinsaibashi and <b>Dotonbori</b>.'], 'Osaka'),
+      _d('A free day in Osaka', 'B', ['The day is yours, for shopping, food or a day trip.', '<b>Optional:</b> Universal Studios Japan, with train tickets.'], 'Osaka'),
+      _d('Osaka', 'B, L', ['<b>Kuromon Market</b>, Osaka’s kitchen.', '<b>Osaka Castle</b>, from outside.', 'A duty-free shop and the Rinku Premium Outlets by the bay.'], 'Osaka, near the airport'),
+      _d('Osaka to Kuala Lumpur', 'B', ['Fly home, with a meal on board.']),
+    ],
+    included=['Return flights from Kuala Lumpur', 'Four nights in 4-star hotels in Osaka', '4 breakfasts and 3 lunches, including grilled eel on rice and a tempura set', 'Tea ceremony and listed entrances'],
+    excluded=['Universal Studios Japan, which runs as an optional extra without a guide', 'Dinners, and meals on the free day', 'Travel insurance and tipping, unless stated'],
+    notes='The tour includes a stop at a duty-free shop.',
+  ),
+  dict(slug='gd-sri-lanka', page='tour-gd-sri-lanka.html', title='Sri Lanka Discovery', region='Sri Lanka', duration='8 days, 7 nights', hero='gd-sri-lanka-hero.jpg', hero_alt='Travellers above the tea bushes at the Nine Arch Bridge in Ella',
+    seo='Sri Lanka Tour Package from Malaysia: Ella, Yala Safari and Galle',
+    line='Tea hills, a safari in Yala, the Nine Arch Bridge and the ramparts of Galle.', hotels='4-star',
+    head='One island, a new landscape every day.',
+    lead='The painted caves of Dambulla and the view of Sigiriya, Kandy by its lake, tea country at Nuwara Eliya, the Nine Arch Bridge at Ella, a safari in Yala, then the south coast: stilt fishermen, Galle Fort and a boat through the mangroves.',
+    highlights=['Dambulla Cave Temple', 'Sigiriya Lion Rock viewpoint', 'Kandy and its cultural show', 'Tea country, Nuwara Eliya', 'Nine Arch Bridge, Ella', 'Yala National Park safari', 'Galle Fort', 'The coastal train'],
+    days=[
+      _d('Kuala Lumpur to Negombo', 'D', ['Fly to Colombo, and on to the beach town of Negombo.'], 'Negombo'),
+      _d('Negombo to Dambulla', 'B, L, D', ['Negombo’s lively <b>fishing village</b>.', 'The <b>Dambulla Cave Temple</b>, five painted caves under a great rock.', 'The view of <b>Sigiriya, the Lion Rock</b>.', '<b>Optional:</b> the climb up Sigiriya, if time allows.'], 'Dambulla', note='Negombo’s fish market closes on Sundays and public holidays.'),
+      _d('Matale and Kandy', 'B, L, D', ['A spice garden at Matale.', 'Around <b>Kandy’s lake</b> by tuk-tuk, and the Temple of the Sacred Tooth Relic.', 'An evening of Kandyan dance and drumming.'], 'Kandy'),
+      _d('Nuwara Eliya', 'B, L, D', ['An arts and crafts centre and a gem museum.', 'A <b>tea plantation and factory</b> in the hills.', '<b>Nuwara Eliya</b>, cool, green and known as Little England.'], 'Nuwara Eliya'),
+      _d('Ella and Yala', 'B, L, D', ['The <b>Nine Arch Bridge</b> by tuk-tuk, and time in Ella.', 'A safari in <b>Yala National Park</b>, known for its elephants and leopards.'], 'Yala', note='Wildlife sightings are never guaranteed.'),
+      _d('The south coast', 'B, L, D', ['The <b>stilt fishermen</b> of Koggala.', '<b>Galle Fort</b>, a walled town by the sea and a UNESCO site.', 'A <b>boat safari on the Madu River</b> and a turtle hatchery.'], 'Beruwala'),
+      _d('The coastal train to Colombo', 'B, L, D', ['A ride on the <b>coastal train</b>, beside the sea.', 'Colombo: Independence Square, Galle Face Green and the Lotus Tower, then shopping at One Galle Face.'], 'Colombo', note='The train depends on the timetable and seats on the day.'),
+      _d('Colombo to Kuala Lumpur', 'B', ['A packed breakfast, then fly home.']),
+    ],
+    included=['Return flights from Kuala Lumpur with SriLankan Airlines', 'Seven nights in 4-star hotels: Negombo, Dambulla, Kandy, Nuwara Eliya, Yala, Beruwala and Colombo', '7 breakfasts, 6 lunches and 7 dinners', 'Entrances to Dambulla, the Temple of the Tooth and Yala, the Madu River boat and the cultural show'],
+    excluded=['The climb up Sigiriya', 'Travel insurance and tipping, unless stated'],
+    notes='Malaysians need an ETA for Sri Lanka, applied for online before you fly; we confirm the rule when you book. The tour includes stops at a spice garden, a crafts centre, a gem museum and a tea factory, where goods are on sale.',
+  ),
+  dict(slug='gd-italy', page='tour-gd-italy.html', title='Italy &amp; the Cinque Terre', region='Europe', duration='10 days, 7 nights', hero='gd-italy-hero.jpg', hero_alt='The coloured houses of Manarola on the cliffs of the Cinque Terre',
+    seo='Italy Tour Package from Malaysia: Cinque Terre, Rome, Florence and Venice',
+    line='Milan, the Cinque Terre by train, Pisa, Rome, Florence and Venice.', hotels='4-star',
+    head='All of Italy’s greats, and five villages by the sea.',
+    lead='Milan’s cathedral, the cliffside villages of the Cinque Terre by train, the Leaning Tower, a full day in Rome and the Vatican, Florence with a steak dinner, Verona, and Venice on foot.',
+    highlights=['Milan Cathedral and the Galleria', 'The Cinque Terre by train', 'The Leaning Tower of Pisa', 'The Colosseum and the Roman Forum', 'St Peter’s Square', 'Florence and a Florentine steak', 'Juliet’s balcony, Verona', 'St Mark’s Square, Venice'],
+    days=[
+      _d('Kuala Lumpur to Milan', '', ['An overnight flight to Milan.']),
+      _d('Milan', 'D', ['<b>Milan Cathedral</b>, La Scala and the arcades of the <b>Galleria Vittorio Emanuele II</b>.', 'Sforza Castle.'], 'Milan'),
+      _d('Genoa and the Cinque Terre', 'B', ['The old port city of <b>Genoa</b>.', 'By train to the <b>Cinque Terre</b>, with time to walk in Vernazza and Manarola.', 'On to Pisa.'], 'Pisa'),
+      _d('Pisa to Rome', 'B', ['The <b>Leaning Tower</b> and the Square of Miracles.', 'South to Rome.'], 'Rome'),
+      _d('Rome and the Vatican', 'B, D', ['The <b>Colosseum</b>, the Arch of Constantine and the <b>Roman Forum</b>.', 'The <b>Trevi Fountain</b> and the Spanish Steps.', '<b>St Peter’s Square</b> and Basilica, from outside.'], 'Rome'),
+      _d('Florence', 'B, D', ['The view from Piazzale Michelangelo.', '<b>Piazza della Signoria</b>, Santa Croce, and the cathedral with Giotto’s bell tower.', 'A leather workshop, and a <b>Florentine steak dinner</b>.'], 'Florence'),
+      _d('Verona', 'B', ['<b>Verona</b> and Juliet’s balcony.', 'The Noventa di Piave designer outlet.'], 'Venice Mestre'),
+      _d('Venice to Milan', 'B', ['<b>St Mark’s Square</b>, the Doge’s Palace, the Bridge of Sighs and the <b>Rialto Bridge</b>.', 'A Murano glass workshop.', 'Back to Milan.'], 'Milan'),
+      _d('Milan to Kuala Lumpur', 'B', ['Fly home.']),
+      _d('Arrive in Kuala Lumpur', '', ['Welcome home.']),
+    ],
+    included=['Return flights from Kuala Lumpur', 'Seven nights in 4-star hotels: Milan 2, Rome 2, Pisa 1, Florence 1, Venice Mestre 1', 'Breakfast daily and 3 dinners, including a Florentine steak', 'The Cinque Terre train'],
+    excluded=['Entry to the Colosseum, St Peter’s Basilica and the Doge’s Palace, which are seen from outside', 'Travel insurance and tipping, unless stated', 'Meals not listed'],
+    notes='The tour includes shopping time in Milan, at a Florence leather workshop, at the Noventa di Piave outlet and at a Murano glass workshop.',
+  ),
+  dict(slug='gd-caucasus', page='tour-gd-caucasus.html', title='Azerbaijan, Georgia &amp; Armenia', region='Caucasus', duration='11 days, 9 nights', hero='gd-caucasus-hero.jpg', hero_alt='Gergeti Trinity Church on its green hill below Mount Kazbek, Georgia',
+    seo='Caucasus Tour Package from Malaysia: Azerbaijan, Georgia and Armenia',
+    line='Three countries between two seas: Baku, Tbilisi, Kazbegi and Yerevan.', hotels='4-star',
+    head='Three countries, one mountain range.',
+    lead='Burning hillsides and mud volcanoes near Baku, the painted palace of Sheki, Tbilisi’s old town by cable car, a 4x4 up to Gergeti Trinity Church below Mount Kazbek, then Lake Sevan and the ancient monasteries of Armenia, with Ararat on the horizon.',
+    highlights=['Yanar Dag, the burning hillside', 'Gobustan rock art and mud volcanoes', 'Palace of the Sheki Khans', 'Tbilisi and Narikala Fortress', 'Gergeti Trinity Church by 4x4', 'Uplistsikhe cave town', 'Lake Sevan', 'Garni Temple and Geghard'],
+    days=[
+      _d('Kuala Lumpur to Baku', 'D', ['Fly to Baku.', '<b>Yanar Dag</b>, a hillside that never stops burning, and the <b>Ateshgah</b> fire temple.', 'Learn to make gutab, Azerbaijan’s stuffed flatbread.'], 'Baku'),
+      _d('Baku and Gobustan', 'B, L, D', ['<b>Gobustan National Park</b>: prehistoric rock carvings, and mud volcanoes by local car.', 'Bibi-Heybat Mosque, and the view from Upland Park.', 'The <b>Maiden Tower</b>, the Palace of the Shirvanshahs and the Heydar Aliyev Centre, from outside.', 'Dinner with a folklore show.'], 'Baku'),
+      _d('Shamakhi, Gabala, Sheki', 'B, L, D', ['The Juma Mosque at Shamakhi.', 'The village of Nij and its Udi church.', 'The <b>Palace of the Sheki Khans</b>, famous for its stained glass.'], 'Sheki'),
+      _d('Into Georgia', 'B, L, D', ['Over the border, and a tasting at the <b>Khareba winery</b>.', 'The <b>Chronicle of Georgia</b>, a hilltop ring of giant bronze pillars.', 'Tbilisi: the Bridge of Peace, the cable car to <b>Narikala Fortress</b>, the sulphur baths and the leaning clock tower.'], 'Tbilisi'),
+      _d('The Georgian Military Highway', 'B, L, D', ['<b>Jvari Monastery</b>, the Zhinvali reservoir and <b>Ananuri Fortress</b>.', 'The Friendship Monument, high in the mountains.', 'By 4x4 to <b>Gergeti Trinity Church</b>, below Mount Kazbek.'], 'Kazbegi'),
+      _d('Gori and Mtskheta', 'B, L, D', ['<b>Uplistsikhe</b>, a town cut into the rock.', 'The Stalin Museum in Gori.', 'Back to Tbilisi by way of Mtskheta.'], 'Tbilisi'),
+      _d('Into Armenia', 'B, L, D', ['<b>Lake Sevan</b>, one of the highest great lakes in the world, and Sevanavank Monastery.', 'On to Yerevan.'], 'Yerevan'),
+      _d('Garni, Geghard, Khor Virap', 'B, L, D', ['<b>Geghard Monastery</b>, partly carved out of the mountain, and the <b>Garni Temple</b>.', '<b>Khor Virap</b>, with Mount Ararat behind it.'], 'Yerevan'),
+      _d('Echmiadzin and Yerevan', 'B, L, D', ['The Cascade, Yerevan’s great stairway.', 'The Erebuni Museum, on the site of the first city.', 'Echmiadzin Cathedral, from outside.'], 'Yerevan'),
+      _d('Yerevan to Kuala Lumpur', 'B', ['Fly home.']),
+      _d('Arrive in Kuala Lumpur', '', ['Welcome home.']),
+    ],
+    included=['Return flights from Kuala Lumpur with Emirates', 'Nine nights in 4-star hotels: Yerevan 3, Baku 2, Tbilisi 2, Sheki 1, Kazbegi 1', '9 breakfasts, 8 lunches and 9 dinners', 'E-visas for Azerbaijan and Armenia', 'Narikala cable car, 4x4 to Gergeti, wine tasting and listed entrances'],
+    excluded=['Travel insurance and tipping, unless stated'],
+    notes='The flight leaves around midnight, so you check in at KLIA on the evening before the departure date. The visas need about 60 days, so book early. Snow can close the road to Kazbegi in winter.',
+  ),
+  dict(slug='gd-kenya', page='tour-gd-kenya.html', title='Kenya Safari', region='Africa', duration='7 days, 4 nights', hero='gd-kenya-hero.jpg', hero_alt='Wildebeest gathering at a river on the savannah',
+    seo='Kenya Safari Package from Malaysia: Maasai Mara, Lake Nakuru and Naivasha',
+    line='Hippos at Naivasha, flamingos at Nakuru, and a full day in the Maasai Mara.', hotels='Safari lodges, and a hotel in Nairobi',
+    head='The Big Five, in one week away.',
+    lead='A boat among the hippos on Lake Naivasha, a walk with giraffes and zebras on Crescent Island, game drives at Lake Nakuru, then two nights in the Maasai Mara with a full day on the plains, in a 4x4 with a pop-up roof.',
+    highlights=['Full-day drive, Maasai Mara', 'Lake Naivasha by boat', 'Crescent Island on foot', 'Lake Nakuru game drive', 'A Maasai village', '4x4 Land Cruiser with pop-up roof', 'Giraffe Centre, Nairobi', 'Lunch at Carnivore'],
+    days=[
+      _d('Kuala Lumpur to Nairobi', '', ['Fly to Nairobi.']),
+      _d('Lake Naivasha and Lake Nakuru', 'L, D', ['A <b>boat on Lake Naivasha</b>, among hippos and waterbirds.', 'A walk on <b>Crescent Island</b>, with giraffe, zebra and antelope.', 'An afternoon <b>game drive at Lake Nakuru</b>.'], 'Lake Nakuru', note='Flamingos move with the seasons, so sightings are not guaranteed.'),
+      _d('To the Maasai Mara', 'B, L, D', ['West to the <b>Maasai Mara National Reserve</b>, with lunch at the lodge.', 'An afternoon game drive.'], 'Maasai Mara'),
+      _d('A full day in the Mara', 'B, L, D', ['A <b>full-day game drive</b> with a picnic lunch, looking for lion, elephant, buffalo, rhino and leopard.', 'A visit to a <b>Maasai village</b>.', '<b>Optional:</b> a hot-air balloon at sunrise.'], 'Maasai Mara'),
+      _d('Back to Nairobi', 'B, L, D', ['Lunch at the <b>Carnivore</b> restaurant.', 'The Utamaduni craft centre.'], 'Nairobi'),
+      _d('Giraffes, then fly home', 'B, L', ['The <b>Giraffe Centre</b>, face to face with Rothschild’s giraffes.', 'Fly home.']),
+      _d('Arrive in Kuala Lumpur', '', ['Welcome home.']),
+    ],
+    included=['Return flights from Kuala Lumpur with Qatar Airways', 'Four nights: Maasai Mara 2, Lake Nakuru 1, Nairobi 1', '4 breakfasts, 5 lunches and 4 dinners', 'Game drives by 4x4, the Naivasha boat, Crescent Island and the Maasai village'],
+    excluded=['Hot-air balloon', 'Yellow fever vaccination', 'Travel insurance and tipping, unless stated'],
+    notes='A yellow fever vaccination is required at least 14 days before departure. The great migration is usually in the Mara from July to October. Small groups may travel with a local guide instead of a tour leader from Kuala Lumpur. We confirm the entry rules when you book.',
+  ),
   dict(slug='ap-zhangjiajie', page='tour-ap-zhangjiajie.html', brand='Apple Vacations', title='Zhangjiajie, Tianmen Mountain &amp; Phoenix Town', region='China', duration='9 days, 6 nights', hero='ap-zhangjiajie-hero.jpg', hero_alt='Sandstone pillars rising from the forest in Zhangjiajie', c1='#3d6b4f', c2='#10241a',
     seo='Zhangjiajie Tour Package from Malaysia: Tianmen Mountain, Glass Bridge and Phoenix Town',
     line='Sandstone pillars, a glass bridge over the canyon, and Phoenix Ancient Town by night.', hotels='Hilton Garden Inn and Park Hyatt, or similar',
@@ -662,83 +839,126 @@ GD_DATES = {
         2027-02-10 2027-02-24
         '''.split()),
     'gd-hokkaido': ('JCS-12', '''
-        2027-01-06 2027-01-13 2027-02-24 2027-03-03 2027-03-17 2027-03-23
+        2027-03-03 2027-03-17 2027-03-23
         '''.split()),
     'gd-turkiye': ('9XCA-1', '''
-        2027-02-04 2027-02-07 2027-02-08 2027-02-11 2027-02-13 2027-02-16 2027-02-18 2027-02-20
-        2027-02-24 2027-03-02 2027-03-03 2027-03-04 2027-03-06 2027-03-09 2027-03-16 2027-03-18
-        2027-03-23 2027-03-25 2027-03-30 2027-04-01 2027-04-06 2027-04-08 2027-04-13 2027-04-15
-        2027-04-20 2027-04-22 2027-04-27 2027-04-29 2027-05-04 2027-05-06 2027-05-11 2027-05-13
-        2027-05-14 2027-05-16 2027-05-17 2027-05-20 2027-05-25 2027-05-27 2027-06-01 2027-06-03
-        2027-06-06 2027-06-10 2027-06-17 2027-06-24 2027-07-01 2027-07-08 2027-07-15 2027-07-22
-        2027-07-29 2027-08-05 2027-08-12 2027-08-19 2027-08-31 2027-09-02 2027-09-09 2027-09-16
-        2027-09-23 2027-09-30 2027-10-07 2027-10-14 2027-10-21 2027-10-27 2027-10-28 2027-11-04
+        2027-02-04 2027-02-07 2027-02-16 2027-02-18 2027-02-20 2027-02-24 2027-03-02 2027-03-03
+        2027-03-04 2027-03-06 2027-03-09 2027-03-16 2027-03-18 2027-03-23 2027-03-25 2027-03-30
+        2027-04-01 2027-04-06 2027-04-08 2027-04-13 2027-04-15 2027-04-20 2027-04-22 2027-04-27
+        2027-04-29 2027-05-04 2027-05-06 2027-05-11 2027-05-13 2027-05-14 2027-05-16 2027-05-17
+        2027-05-20 2027-05-25 2027-05-27 2027-06-01 2027-06-03 2027-06-06 2027-06-10 2027-06-17
+        2027-06-24 2027-07-01 2027-07-08 2027-07-15 2027-07-22 2027-07-29 2027-08-05 2027-08-12
+        2027-08-19 2027-08-31 2027-09-02 2027-09-09 2027-09-16 2027-09-23 2027-09-30 2027-10-07
+        2027-10-14 2027-10-21 2027-10-27 2027-10-28 2027-11-04
         '''.split()),
     'gd-eastern-europe': ('9EBP', '''
-        2027-04-11 2027-04-25 2027-05-13 2027-05-27
+        2027-04-11 2027-04-25 2027-05-13 2027-05-27 2027-06-01 2027-10-08 2027-10-14 2027-11-09
         '''.split()),
     'gd-new-zealand': ('NZW / NZW(R)', '''
         2027-05-19 2027-06-03
         '''.split()),
     'gd-south-africa': ('11XSA', '''
-        2027-02-16 2027-03-16 2027-04-20 2027-05-26 2027-06-15 2027-07-06 2027-07-27 2027-08-10
-        2027-08-21 2027-09-14
+        2027-03-16 2027-04-20 2027-05-26 2027-06-15 2027-07-06 2027-07-27 2027-08-10 2027-08-21
+        2027-09-14
         '''.split()),
     'gd-japan': ('JDR-21', '''
-        2027-01-27 2027-02-04 2027-02-21 2027-04-06 2027-04-15 2027-04-29 2027-05-04 2027-05-13
-        2027-05-25 2027-05-26 2027-05-29 2027-06-02 2027-06-15 2027-06-29 2027-07-06 2027-07-20
-        2027-08-03 2027-08-17 2027-09-07 2027-09-08 2027-09-15 2027-10-06 2027-10-20 2027-11-03
+        2027-02-04 2027-02-21 2027-04-06 2027-04-15 2027-04-29 2027-05-04 2027-05-13 2027-05-25
+        2027-05-26 2027-05-29 2027-06-02 2027-06-15 2027-06-29 2027-07-06 2027-07-20 2027-08-03
+        2027-08-17 2027-09-07 2027-09-08 2027-09-15 2027-10-06 2027-10-20 2027-11-03
         '''.split()),
     'gd-korea': ('DZP-10', '''
         2027-03-06 2027-03-09 2027-03-10 2027-03-11 2027-03-27 2027-03-28 2027-04-03 2027-04-04
         2027-04-07 2027-04-11 2027-04-14 2027-04-17 2027-04-18 2027-04-20 2027-04-21 2027-04-25
         2027-04-30 2027-05-06 2027-05-09 2027-05-13 2027-05-16 2027-05-19 2027-05-20 2027-05-23
-        2027-05-24 2027-05-27 2027-05-28 2027-06-02 2027-06-08 2027-06-09 2027-06-18 2027-07-04
-        2027-07-09 2027-07-17 2027-07-20 2027-08-03 2027-08-17 2027-08-30 2027-08-31 2027-09-04
-        2027-09-07 2027-09-12 2027-09-23 2027-09-30 2027-10-09 2027-10-16 2027-10-24 2027-10-26
-        2027-10-31 2027-11-07 2027-11-13 2027-11-20
+        2027-05-24 2027-05-27 2027-05-28 2027-06-02 2027-06-08 2027-06-18 2027-07-04 2027-07-17
+        2027-07-20 2027-08-03 2027-08-17 2027-08-30 2027-08-31 2027-09-04 2027-09-07 2027-09-12
+        2027-09-23 2027-09-30 2027-10-09 2027-10-16 2027-10-24 2027-10-26 2027-10-31 2027-11-07
+        2027-11-13 2027-11-20
         '''.split()),
     'gd-taiwan': ('WLB-11', '''
         2027-02-17 2027-02-23 2027-02-24 2027-03-17 2027-04-07 2027-04-28 2027-05-18 2027-05-28
-        2027-06-03 2027-06-30 2027-07-21 2027-08-04
+        2027-06-03 2027-06-30 2027-08-04 2027-08-31 2027-09-12 2027-09-29 2027-10-13 2027-10-27
+        2027-11-17
         '''.split()),
     'gd-vietnam': ('VDG-8U', '''
-        2027-01-20 2027-02-03 2027-02-04 2027-02-09 2027-02-10 2027-02-24 2027-03-03 2027-03-09
-        2027-03-24 2027-03-27 2027-04-09 2027-04-16 2027-04-23 2027-04-28 2027-05-07 2027-05-12
-        2027-05-13 2027-05-14 2027-05-16 2027-05-20 2027-05-27 2027-06-01 2027-06-02 2027-06-03
-        2027-06-06 2027-06-19 2027-06-24
+        2027-02-03 2027-02-04 2027-02-09 2027-02-10 2027-02-24 2027-03-03 2027-03-09 2027-03-27
+        2027-04-09 2027-04-16 2027-04-23 2027-04-28 2027-05-07 2027-05-12 2027-05-13 2027-05-14
+        2027-05-16 2027-05-20 2027-05-27 2027-06-01 2027-06-02 2027-06-03 2027-06-06 2027-06-19
+        2027-06-24 2027-07-01 2027-07-09 2027-07-10 2027-07-16 2027-07-23 2027-08-06 2027-08-13
+        2027-08-14 2027-08-19 2027-08-26 2027-08-27 2027-09-02 2027-09-11 2027-10-02 2027-10-09
+        2027-10-16 2027-10-30
         '''.split()),
     'gd-switzerland-italy': ('10ESI', '''
-        2027-03-07 2027-03-30 2027-04-06 2027-04-12 2027-04-22 2027-05-04 2027-05-14 2027-05-17
-        2027-05-29 2027-09-15 2027-09-23 2027-10-04 2027-10-27 2027-11-02 2027-11-11 2027-11-23
+        2027-04-06 2027-04-12 2027-04-22 2027-05-04 2027-05-14 2027-05-17 2027-05-29 2027-09-15
+        2027-09-23 2027-10-04 2027-10-27 2027-11-02 2027-11-11 2027-11-23
         '''.split()),
     'gd-dubai': ('6XDA', '''
-        2027-02-08 2027-02-24 2027-03-06 2027-03-07 2027-03-09 2027-03-10 2027-03-11 2027-03-23
-        2027-03-30 2027-04-06 2027-04-13 2027-04-20
+        2027-02-24 2027-03-06 2027-03-07 2027-03-09 2027-03-10 2027-03-11 2027-03-23 2027-03-30
+        2027-04-06 2027-04-13 2027-04-20
         '''.split()),
     'gd-beijing': ('COQ-8', '''
-        2027-02-27 2027-03-13
+        2027-03-13
         '''.split()),
     'gd-bali': ('BED-4', '''
-        2027-01-15 2027-01-22 2027-01-30 2027-02-06 2027-02-07 2027-02-20 2027-02-24 2027-03-10
-        2027-03-19 2027-03-26
+        2027-01-30 2027-02-06 2027-02-07 2027-02-20 2027-02-24 2027-03-10 2027-03-19 2027-03-26
+        '''.split()),
+    'gd-shanghai': ('CIF', '''
+        2027-02-10 2027-02-20 2027-02-28 2027-03-03 2027-03-05 2027-03-10 2027-03-14 2027-03-22
+        2027-03-27 2027-04-05 2027-04-09 2027-04-12 2027-04-16 2027-04-18 2027-04-19 2027-04-23
+        2027-05-08 2027-05-11 2027-05-15 2027-05-17 2027-05-19 2027-05-23 2027-05-24 2027-05-29
+        2027-05-30 2027-06-02 2027-06-06 2027-06-12 2027-06-19 2027-09-10 2027-10-11 2027-10-15
+        2027-10-22 2027-10-25 2027-11-03 2027-11-08 2027-11-12 2027-11-17
+        '''.split()),
+    'gd-jiuzhaigou': ('CAL', '''
+        2027-02-04 2027-02-19 2027-02-23 2027-03-05 2027-03-28 2027-04-05 2027-04-07 2027-04-11
+        2027-04-13 2027-04-20 2027-05-12 2027-05-26 2027-05-31 2027-06-01 2027-06-11 2027-08-30
+        2027-11-13 2027-11-17
+        '''.split()),
+    'gd-hanoi': ('VHM-9', '''
+        2027-01-21 2027-02-10 2027-02-11 2027-02-12 2027-02-18 2027-02-21 2027-02-24 2027-02-26
+        2027-03-04 2027-03-11 2027-03-19 2027-03-27 2027-04-02 2027-04-16 2027-04-30 2027-05-13
+        2027-05-14 2027-05-17 2027-05-22 2027-06-03 2027-06-05 2027-06-11 2027-07-03 2027-07-17
+        2027-07-30 2027-08-16 2027-08-20 2027-09-10 2027-09-20 2027-10-25
+        '''.split()),
+    'gd-osaka': ('JRJ-5', '''
+        2027-02-07 2027-02-19 2027-02-21 2027-02-26 2027-03-10 2027-03-18 2027-03-21 2027-04-04
+        2027-04-18 2027-04-22 2027-05-02 2027-05-06 2027-05-16 2027-05-26 2027-05-28 2027-06-03
+        2027-06-09 2027-06-16 2027-06-20 2027-07-04 2027-07-17 2027-08-01 2027-08-15
+        '''.split()),
+    'gd-italy': ('10EMM', '''
+        2027-02-07 2027-02-15 2027-03-07 2027-03-08 2027-04-06 2027-04-23 2027-04-28 2027-05-04
+        2027-05-14 2027-05-17 2027-05-29 2027-09-15 2027-09-23 2027-10-04 2027-10-13 2027-10-18
+        '''.split()),
+    'gd-caucasus': ('11XBY', '''
+        2027-02-17 2027-02-24 2027-03-03 2027-03-17 2027-03-31 2027-04-14 2027-04-21 2027-04-28
+        2027-05-05 2027-05-10 2027-05-21 2027-05-26 2027-06-02 2027-06-09 2027-06-16 2027-06-23
+        2027-06-30 2027-07-07 2027-07-14 2027-07-21 2027-07-28 2027-08-04 2027-08-11 2027-08-18
+        '''.split()),
+    'gd-kenya': ('7XKN', '''
+        2027-03-06 2027-03-25 2027-04-15 2027-05-13 2027-06-10 2027-06-24 2027-07-15 2027-07-29
+        2027-08-12 2027-08-26 2027-09-14
+        '''.split()),
+    'gd-sri-lanka': ('8XCC', '''
+        2027-01-17 2027-02-20 2027-02-27 2027-03-06 2027-03-13 2027-03-20 2027-03-27 2027-04-03
+        2027-04-10 2027-04-17 2027-04-24 2027-05-01 2027-05-08 2027-05-15 2027-05-22 2027-05-29
+        2027-06-05 2027-06-12 2027-06-19 2027-06-26 2027-07-03 2027-07-10 2027-07-17 2027-07-24
+        2027-07-31 2027-08-07 2027-08-14 2027-08-21 2027-08-28 2027-09-04 2027-09-11 2027-09-18
+        2027-09-25 2027-10-02 2027-10-09 2027-10-16 2027-10-23 2027-10-30
         '''.split()),
     'gd-usa': ('10UYY', '''
         2027-02-21 2027-03-14 2027-04-11 2027-05-09 2027-06-13
         '''.split()),
     'gd-egypt': ('9XCG', '''
-        2027-02-01 2027-02-02 2027-02-21 2027-03-03 2027-03-07 2027-03-17 2027-04-11 2027-04-18
-        2027-04-25 2027-09-12 2027-09-19 2027-09-26 2027-10-03 2027-10-10 2027-10-17 2027-10-24
-        2027-10-31 2027-11-07 2027-11-14 2027-11-21 2027-11-28 2027-12-05 2027-12-12 2027-12-19
-        2027-12-26
+        2027-02-21 2027-03-03 2027-03-07 2027-03-17 2027-04-11 2027-04-18 2027-04-25 2027-09-12
+        2027-09-19 2027-09-26 2027-10-03 2027-10-10 2027-10-17 2027-10-24 2027-10-31 2027-11-07
+        2027-11-14 2027-11-21 2027-11-28 2027-12-05 2027-12-12 2027-12-19 2027-12-26
         '''.split()),
     # Apple Vacations tours, bookable dates from applevacations.my/en/tour.php?pckg_id=<id>, checked 1 November 2026 (dates marked Full left out)
     'ap-zhangjiajie': ('CNEZJ09', '''
-        2027-02-20 2027-03-14 2027-03-28 2027-04-10 2027-04-17 2027-04-21 2027-05-08 2027-05-15
-        2027-05-22 2027-05-27 2027-09-01 2027-09-04 2027-09-09 2027-09-14 2027-09-21 2027-10-07
-        2027-10-08 2027-10-15 2027-10-16 2027-10-22 2027-10-23 2027-10-29 2027-11-03 2027-11-06
-        2027-11-12 2027-11-13 2027-11-14 2027-11-19 2027-11-20 2027-11-21 2027-12-05 2027-12-12
-        2027-12-19
+        2027-03-14 2027-03-28 2027-04-10 2027-04-17 2027-04-21 2027-05-08 2027-05-15 2027-05-22
+        2027-05-27 2027-09-01 2027-09-04 2027-09-09 2027-09-14 2027-09-21 2027-10-07 2027-10-08
+        2027-10-15 2027-10-16 2027-10-22 2027-10-23 2027-10-29 2027-11-03 2027-11-06 2027-11-12
+        2027-11-13 2027-11-14 2027-11-19 2027-11-20 2027-11-21 2027-12-05 2027-12-12 2027-12-19
         '''.split()),
     'ap-australia': ('AUMEL09', '''
         2027-02-04 2027-04-17 2027-05-15 2027-05-27 2027-06-08

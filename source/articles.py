@@ -32,14 +32,14 @@ ARTICLES = [
     cta=('Plan your 2027 trips', 'Tell us which break you have in mind and who is travelling, and we’ll suggest the departures that fit.', 'tours.html', 'Browse tours')),
 
   dict(slug='chinese-new-year-2027', cat='dest', seo='Chinese New Year 2027 Holiday Packages from Malaysia: 8 Group Tours for the Long Break', title='Chinese New Year 2027: eight trips for the long break',
-    lead='Chinese New Year falls on Saturday 6 February 2027. With the public holidays and a few days of leave, the break stretches to a week or more: long enough for snow, a southern summer or the desert. These are the eight departures we would book first.',
+    lead='Chinese New Year falls on Saturday 6 February 2027. With the public holidays and a few days of leave, the break stretches to a week or more: long enough for snow, a southern summer or old Shanghai. These are the eight departures we would book first.',
     excerpt='Eight group tours that leave around 6 February 2027.',
-    date='3 November 2026', updated='22 December 2026', read='6 min read', img='ap-finland-hero.jpg', pos='30% 60%', alt='A reindeer sleigh ride through a snowy forest in Finnish Lapland',
-    body='''<p>Chinese New Year brings one of the longest breaks of the year. In 2027 the first day falls on Saturday 6 February. Put the public holidays together with a few days of annual leave and you have a week or more: time for snow in Lapland, summer in Sydney, or the dunes outside Dubai.</p>
+    date='3 November 2026', updated='29 December 2026', read='6 min read', img='ap-finland-hero.jpg', pos='30% 60%', alt='A reindeer sleigh ride through a snowy forest in Finnish Lapland',
+    body='''<p>Chinese New Year brings one of the longest breaks of the year. In 2027 the first day falls on Saturday 6 February. Put the public holidays together with a few days of annual leave and you have a week or more: time for snow in Lapland, summer in Sydney, or the water towns near Shanghai.</p>
     <p>Each of these group tours leaves within a few days of the new year, with return flights from Kuala Lumpur, hotels, meals and a tour leader arranged.</p>
     <h2>At a glance</h2>
-    <table class="data-table"><thead><tr><th scope="col">Tour</th><th scope="col">Length</th><th scope="col">Departs</th></tr></thead><tbody><tr><td>Sydney and Melbourne</td><td>9 days</td><td>4 Feb</td></tr><tr><td>Tokyo to Osaka via Mount Fuji</td><td>7 days</td><td>4 Feb</td></tr><tr><td>Finnish Lapland</td><td>10 days</td><td>3, 6 Feb</td></tr><tr><td>Türkiye</td><td>9 days</td><td>4, 7, 8 Feb</td></tr><tr><td>Dubai and Abu Dhabi</td><td>6 days</td><td>8 Feb</td></tr><tr><td>Bali and Lovina</td><td>5 days</td><td>30 Jan, 6, 7 Feb</td></tr><tr><td>Da Nang, Hoi An and Hue</td><td>5 days</td><td>3, 4, 9, 10 Feb</td></tr><tr><td>Spain and Portugal</td><td>12 days</td><td>6 Feb</td></tr></tbody></table>
-    <p>Departures open for booking on 22 December 2026. Ask us which still have seats.</p>
+    <table class="data-table"><thead><tr><th scope="col">Tour</th><th scope="col">Length</th><th scope="col">Departs</th></tr></thead><tbody><tr><td>Sydney and Melbourne</td><td>9 days</td><td>4 Feb</td></tr><tr><td>Tokyo to Osaka via Mount Fuji</td><td>7 days</td><td>4 Feb</td></tr><tr><td>Finnish Lapland</td><td>10 days</td><td>3, 6 Feb</td></tr><tr><td>Türkiye</td><td>9 days</td><td>4, 7 Feb</td></tr><tr><td>Shanghai, Suzhou and Hangzhou</td><td>8 days</td><td>10 Feb</td></tr><tr><td>Bali and Lovina</td><td>5 days</td><td>30 Jan, 6, 7 Feb</td></tr><tr><td>Da Nang, Hoi An and Hue</td><td>5 days</td><td>3, 4, 9, 10 Feb</td></tr><tr><td>Spain and Portugal</td><td>12 days</td><td>6 Feb</td></tr></tbody></table>
+    <p>Departures open for booking on 29 December 2026. Ask us which still have seats.</p>
     <h2>1. Sydney and Melbourne in summer</h2>
     <p>February is high summer in Australia: long evenings on Sydney Harbour, the Blue Mountains, the Great Ocean Road and little penguins coming ashore at dusk. Nine days, and a small time difference that children sleep off easily. <a href="tour-ap-australia.html">See the Australia tour</a>.</p>
     <h2>2. Japan, from Tokyo to Osaka</h2>
@@ -47,9 +47,9 @@ ARTICLES = [
     <h2>3. Finnish Lapland and the northern lights</h2>
     <p>The long Arctic nights of February are prime time for the aurora. Days are for husky and reindeer sleighs, snow and a king crab lunch across the border in Norway. A trip the children will talk about for years. <a href="tour-ap-finland.html">See the Lapland tour</a>.</p>
     <h2>4. Türkiye</h2>
-    <p>Winter is Türkiye’s quiet season: shorter queues in Istanbul, and balloons over a frosted Cappadocia at dawn. Nine days through Istanbul, Pamukkale and Cappadocia, with three departures around the new year. <a href="tour-gd-turkiye.html">See the Türkiye tour</a>.</p>
-    <h2>5. Dubai and Abu Dhabi</h2>
-    <p>February is the pleasant season in the Gulf, with warm days and cool evenings. The Burj Khalifa, an evening in the dunes by 4x4, a dhow dinner cruise and the Sheikh Zayed Grand Mosque, all in six days, which fits neatly inside the holiday. <a href="tour-gd-dubai.html">See the Dubai tour</a>.</p>
+    <p>Winter is Türkiye’s quiet season: shorter queues in Istanbul, and balloons over a frosted Cappadocia at dawn. Nine days through Istanbul, Pamukkale and Cappadocia, with two departures around the new year. <a href="tour-gd-turkiye.html">See the Türkiye tour</a>.</p>
+    <h2>5. Shanghai and the water towns</h2>
+    <p>Red lanterns over the canals of Wuzhen, West Lake in winter, the old lanes of Suzhou, and Yuyuan in its new-year best. Eight days, with one left free in Shanghai. <a href="tour-gd-shanghai.html">See the Shanghai tour</a>.</p>
     <h2>6. Bali and Lovina</h2>
     <p>The shortest trip on the list: five days, a three-hour flight, and no jet lag. Ubud, the volcano at Kintamani, a dawn boat out to the dolphins at Lovina and sunset at Tanah Lot. February is Bali’s wet season, so expect an afternoon shower; mornings are usually clear. <a href="tour-gd-bali.html">See the Bali tour</a>.</p>
     <h2>7. Da Nang, Hoi An and Hue</h2>
@@ -67,7 +67,7 @@ ARTICLES = [
   dict(slug='long-weekend-malaysia', cat='dest', seo='Malaysia Long Weekends 2027: Where to Go for a Short Break', title='Long weekends in 2027: where to go in Malaysia',
     lead='The first long weekends of 2027 come early, on 22 January and 1 February. Three days is plenty for a proper break, no passport needed. Here is where we would go.',
     excerpt='Hill stations, heritage towns and islands, a short drive or flight away.',
-    date='3 November 2026', updated='22 December 2026', read='5 min read', img='jr-long-weekend.jpg', alt='Tea estates rolling over the hills of the Cameron Highlands', credit='Photo: Will Ellis, <a href="https://commons.wikimedia.org/w/index.php?curid=1872781" rel="noopener" target="_blank">Wikimedia Commons</a>, CC BY 2.0',
+    date='3 November 2026', updated='29 December 2026', read='5 min read', img='jr-long-weekend.jpg', alt='Tea estates rolling over the hills of the Cameron Highlands', credit='Photo: Will Ellis, <a href="https://commons.wikimedia.org/w/index.php?curid=1872781" rel="noopener" target="_blank">Wikimedia Commons</a>, CC BY 2.0',
     body='''<p>Some of the best trips are the short ones. A long weekend is enough to swap the city for cool hill air, a plate of hawker food in a heritage town, or a quiet beach, and be back at your desk the next morning without jet lag.</p>
     <h2>Dates to mark</h2>
     <table class="data-table"><thead><tr><th scope="col">Holiday</th><th scope="col">2027</th><th scope="col">The break</th></tr></thead><tbody><tr><td>Thaipusam</td><td>Fri 22 Jan</td><td>3 days, in states that observe it</td></tr><tr><td>Federal Territory Day</td><td>Mon 1 Feb</td><td>3 days, in Kuala Lumpur, Putrajaya and Labuan</td></tr><tr><td>Hari Raya Haji</td><td>Mon 17 May</td><td>3 days</td></tr><tr><td>Wesak Day</td><td>Thu 20 May</td><td>4 days, with Friday off</td></tr><tr><td>Agong’s Birthday</td><td>Mon 7 Jun</td><td>3 days</td></tr><tr><td>Malaysia Day</td><td>Thu 16 Sep</td><td>4 days, with Friday off</td></tr></tbody></table>
@@ -100,12 +100,12 @@ ARTICLES = [
   dict(slug='hari-raya-2027', cat='dest', seo='Hari Raya Holiday Packages 2027 from Malaysia: 5 Tours for the Raya Break', title='Hari Raya 2027: five trips for the Raya break',
     lead='Hari Raya Aidilfitri is expected on 10 March 2027, and with it comes one of the longest breaks of the year. These are five group tours that leave in the Raya weeks.',
     excerpt='Five group tours that leave in the Raya weeks of March 2027.',
-    date='3 November 2026', updated='22 December 2026', read='5 min read', img='jr-raya.jpg', alt='The white domes and minarets of the Sheikh Zayed Grand Mosque in Abu Dhabi at dusk',
+    date='3 November 2026', updated='29 December 2026', read='5 min read', img='jr-raya.jpg', alt='The white domes and minarets of the Sheikh Zayed Grand Mosque in Abu Dhabi at dusk',
     body='''<p>Hari Raya Aidilfitri 2027 is expected on Wednesday 10 March. The March school break falls in the same week. Add a few days of annual leave and you have a week or more: time for spring in Korea, balloons over Cappadocia or the Pyramids of Giza.</p>
     <p>These five group tours leave in the Raya weeks, before and after the holidays, with return flights from Kuala Lumpur, hotels, meals and a tour leader arranged.</p>
     <h2>At a glance</h2>
     <table class="data-table"><thead><tr><th scope="col">Tour</th><th scope="col">Length</th><th scope="col">Departs</th></tr></thead><tbody><tr><td>Seoul, Nami Island and Mount Sorak</td><td>6 days</td><td>6, 9, 10, 11 Mar</td></tr><tr><td>Türkiye</td><td>9 days</td><td>4, 6, 9, 16, 18 Mar</td></tr><tr><td>Dubai and Abu Dhabi</td><td>6 days</td><td>6, 7, 9, 10, 11, 23 Mar</td></tr><tr><td>Egypt and the Nile</td><td>9 days</td><td>3, 7, 17 Mar</td></tr><tr><td>Bali and Lovina</td><td>5 days</td><td>10, 19 Mar</td></tr></tbody></table>
-    <p>Departures open for booking on 22 December 2026. Ask us which still have seats.</p>
+    <p>Departures open for booking on 29 December 2026. Ask us which still have seats.</p>
     <h2>1. South Korea in early spring</h2>
     <p>March in Korea is cool and crisp, a welcome change from home. Nami Island, the cable car in Seoraksan, a day at Everland and Gyeongbokgung Palace in hanbok. With four departures in the Raya week, it is an easy trip to fit into the holidays. <a href="tour-gd-korea.html">See the Korea tour</a>.</p>
     <h2>2. Türkiye</h2>
@@ -118,7 +118,7 @@ ARTICLES = [
     <p>A short break for the middle of the week: five days, a three-hour flight and no jet lag. Uluwatu on its cliff, the market at Ubud, dolphins off Lovina at dawn and sunset at Tanah Lot. The rains begin to ease in March. <a href="tour-gd-bali.html">See the Bali tour</a>.</p>
     <p class="pull">One long break, five ways to spend it.</p>
     <h2>Prefer the water?</h2>
-    <p>A northern lights voyage along the Norwegian coast leaves on 5 and 16 March, and a Yangtze River cruise through the Three Gorges leaves Kuala Lumpur on 27 March. Ask us about these and other <a href="services.html#cruises">cruises</a>.</p>
+    <p>A northern lights voyage along the Norwegian coast leaves on 5 and 16 March, and a Yangtze River cruise through the Three Gorges leaves Kuala Lumpur on 11 and 27 March. Ask us about these and other <a href="services.html#cruises">cruises</a>.</p>
     <h2>Book early</h2>
     <p>Fares for the Raya weeks rise early. Confirming in January gives the best choice of dates and flights.</p>''',
     cta=('Plan your Raya trip', 'Tell us your dates and who is travelling, and we’ll suggest the departure that fits around your family’s Raya.', 'tours.html', 'Browse tours')),
