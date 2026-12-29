@@ -61,6 +61,14 @@ TOURS_ZH = {  # card text; GD titles and regions come from tours_zh.py so card a
     'gd-dubai': dict(short='迪拜', line='哈利法塔、沙漠冲沙、帆船晚餐游河与谢赫扎耶德大清真寺'),
     'gd-beijing': dict(short='北京', line='故宫、夜游司马台长城、天坛，全程无购物站'),
     'gd-bali': dict(short='巴厘岛', line='情人崖、乌布、京打马尼、罗威那看海豚与海神庙日落'),
+    'gd-shanghai': dict(short='上海', line='西湖、夜宿乌镇、苏州老街与上海滩'),
+    'gd-jiuzhaigou': dict(short='九寨沟', line='九寨黄龙、乐山大佛与大熊猫，全程无购物站'),
+    'gd-hanoi': dict(short='河内', line='畅游下龙湾，漫步沙坝山城，乘缆车登番西邦峰'),
+    'gd-osaka': dict(short='大阪', line='奈良小鹿、京都鸟居与竹林，再留一天自由逛大阪'),
+    'gd-sri-lanka': dict(short='斯里兰卡', line='高山茶园、九拱桥、雅拉野生动物之旅与加勒古堡'),
+    'gd-italy': dict(short='意大利', line='米兰、火车游五渔村、比萨、罗马、佛罗伦萨与威尼斯'),
+    'gd-caucasus': dict(short='高加索', line='巴库永恒之火、格鲁吉亚雪山教堂与亚美尼亚塞凡湖'),
+    'gd-kenya': dict(short='肯尼亚', line='奈瓦沙湖、纳库鲁湖，再到马赛马拉住两晚'),
     'gd-usa': dict(short='美国', line='纽约、费城、华盛顿、尼亚加拉瀑布与波士顿'),
     'ap-zhangjiajie': dict(short='张家界', line='砂岩峰林、峡谷玻璃桥、天门山与凤凰古城'),
     'ap-dongbei': dict(short='哈尔滨', line='雾凇、雪中温泉与哈尔滨冰雪大世界'),
@@ -595,7 +603,7 @@ def phrase_breaks(html):
 
 
 # English that may stay on a Chinese page: names, the legal entity, the address, contact details
-KEEP = ['Will Ellis', 'Wikimedia Commons', 'CC BY', 'Dubai & Abu Dhabi', 'Beijing & Gubei Water Town', 'Bali & Lovina', 'East Coast USA', 'AirAsia X', 'Hard Rock Cafe', 'Love Bali', 'Page One', 'YSL Travel & Tours Sdn Bhd', 'YSL Travel & Tours', 'Travel & Tours', 'Golden Destinations', 'Parlo Tours', 'Apple Vacations',
+KEEP = ['Shanghai, Suzhou, Hangzhou & Wuzhen', 'Chengdu, Jiuzhaigou & Huanglong', 'Hanoi, Sapa & Halong Bay', 'Osaka, Kyoto & Nara', 'Sri Lanka Discovery', 'Italy & the Cinque Terre', 'Azerbaijan, Georgia & Armenia', 'Kenya Safari', 'One Galle Face', 'Will Ellis', 'Wikimedia Commons', 'CC BY', 'Dubai & Abu Dhabi', 'Beijing & Gubei Water Town', 'Bali & Lovina', 'East Coast USA', 'AirAsia X', 'Hard Rock Cafe', 'Love Bali', 'Page One', 'YSL Travel & Tours Sdn Bhd', 'YSL Travel & Tours', 'Travel & Tours', 'Golden Destinations', 'Parlo Tours', 'Apple Vacations',
         'No 5, Lorong Sungai Puloh 13A', 'Taman Klang Utama', 'Klang, Selangor', 'Max Filter Industries', 'Sendok Group', 'Megastra Jaya',
         'Ctrip', 'The Boma', 'Spice Route', 'China Eastern', 'Kitaichi Glass', 'Shiroi Koibito Park', 'Shiroi Koibito', 'Mitsui Outlet Park',
         'Galeries Lafayette', 'Parndorf Designer Outlet', 'Sky Tower Orbit',
