@@ -123,6 +123,31 @@ ARTICLES = [
     <p>Fares for the Raya weeks rise early. Confirming in January gives the best choice of dates and flights.</p>''',
     cta=('Plan your Raya trip', 'Tell us your dates and who is travelling, and we’ll suggest the departure that fits around your family’s Raya.', 'tours.html', 'Browse tours')),
 
+  dict(slug='yunnan-spring-2027', cat='dest', seo='Yunnan in March and April 2027: Dali, Lugu Lake and Meili Snow Mountain', title='Yunnan in spring: snow peaks and a quiet lake',
+    lead='Nine days from Dali to Meili Snow Mountain, flying direct from Subang on 2 March and 20 April 2027.',
+    excerpt='Blossom in Dali, still water at Lugu Lake, and first light on Meili Snow Mountain.',
+    date='29 December 2026', read='3 min read', img='yn-hero.jpg', alt='Lugu Lake and its islands under a clear blue sky',
+    body='''<p>Spring reaches Yunnan in layers. In Dali the days are mild and the trees are in blossom. A few hours north, Shangri-La still has winter in the air. <a href="tour-yunnan.html">Golden Peak, Hidden Lake</a>, our own tour, takes in both in nine days.</p>
+    <h2>Start gently, in Dali</h2>
+    <p>After a night in Kunming, we drive to Dali for an evening in the lantern-lit old town and a banquet of local Bai dishes.</p>
+    <h2>A morning on Lugu Lake</h2>
+    <p>Stay in a lakeside guesthouse, watch for sunrise, then cross to Liwubi Island in a traditional dugout boat.</p>
+    <h2>Lijiang, on foot</h2>
+    <p>Canals, cobbles and timber houses in a UNESCO-listed old town, then the Lijiang imperial feast.</p>
+    <h2>Up to Shangri-La</h2>
+    <p>Turn the giant prayer wheel in Dukezong, and take photos in Tibetan dress by Napa Lake.</p>
+    <h2>Waiting for gold</h2>
+    <p>At Meili Snow Mountain, first light can turn the peaks gold. It needs a clear sky, so nobody can promise it, but we’ll be up early and waiting.</p>
+    <figure class="inline-fig"><img src="assets/yn-card.jpg" alt="First light turning the peaks of Meili Snow Mountain gold" width="536" height="429" loading="lazy"></figure>
+    <h2>The way home</h2>
+    <p>Walk the cliffside skywalk at Balagezong, take the high-speed train to Kunming, and stop at Dounan, Asia’s largest flower market.</p>
+    <h2>What to pack</h2>
+    <ul><li><b>Layers:</b> Dali is around 7 to 20°C in March, Shangri-La about −3 to 9°C, with some snow.</li><li><b>For the plateau:</b> a warm jacket, gloves, sunglasses and sunscreen.</li><li><b>Take it slowly:</b> Shangri-La and Deqin are above 3,000m. If you have a heart or lung condition, speak to your doctor before booking.</li></ul>
+    <p>For more on altitude and packing, see our <a href="journal-yunnan.html">first-timer’s guide to Yunnan</a>.</p>
+    <h2>March or April?</h2>
+    <p>Choose 2 March for crisp air and a better chance of snow, or 20 April for milder days.</p>''',
+    cta=('Golden Peak, Hidden Lake', 'Both departures include direct Batik Air flights from Subang, seven nights’ stay, most meals and a tour leader from Kuala Lumpur.', 'tour-yunnan.html', 'See the full itinerary')),
+
   dict(slug='yunnan', cat='dest', seo='Yunnan Travel Guide for First-Timers: Altitude, Packing and When to Go', title="A first-timer’s guide to Yunnan’s high country",
     lead='Kunming, Lijiang and Shangri-La climb from a mild spring city to the edge of the Tibetan plateau in a single trip. A little preparation makes the first days much easier.',
     excerpt='Kunming, Lijiang and Shangri-La, and how to enjoy the climb.',

@@ -1110,6 +1110,9 @@ html .t-dep > span:first-child { flex: none; white-space: nowrap; }
   .lv-d span { font-size: 16px; border-radius: 7px; padding: 7px 0 8px; }
 }
 
+.article-body .inline-fig { margin: 28px auto; max-width: 536px; }
+.article-body .inline-fig img { width: 100%; height: auto; border-radius: 18px; }
+
 /* Chinese site (dist/zh/, <html lang="zh-Hans">). Latin text keeps the site's typefaces; Chinese falls through to
    Noto Serif SC for headings and Noto Sans SC for text. Chinese has no italics, so red accent words stay upright
    and keep their colour; negative tracking and tight leading are opened up for the characters. */
